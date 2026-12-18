@@ -6,6 +6,10 @@
 
 Both of you are right, which is the most painful outcome possible, so I am adjourning us all to lunch.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## Usage
 
-102 characters · sha256 `5f6104d3c4c4c853b5a4ad9e9bdb6a7d6cb6dd88b07eae2cada1a220a3eb9a36`
+Run it with `OUTPUT_DIR` set to a directory you choose:
+`OUTPUT_DIR=/tmp/demo python3 main.py`. The reply is printed and
+written to `entry.txt` in that directory. If `OUTPUT_DIR` is
+unset, `MAKEFUN_OUTPUT_DIR` is checked next, with `/output` as
+the final default. Standard library only, identical every run.
